@@ -15,9 +15,7 @@ def to_grade(score):
 
 
 def average(scores):
-    if len(scores) == 0:
-        return 0
-    return round(sum(scores) / len(scores), 2)
+    return round(sum(scores) / len(scores), 2) if scores else 0
 
 
 def is_pass(score):
