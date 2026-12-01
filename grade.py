@@ -14,13 +14,11 @@ def to_grade(score):
         return "F"
 
 
-def average(scores):
-    return round(sum(scores) / len(scores), 2) if scores else 0
-
-
 def is_pass(score):
     return score >= 50
 
+def average(scores):
+    return round(sum(scores) / len(scores), 2) if scores else 0
 
 if __name__ == "__main__":
     scores = [85, 72, 64, 91]
