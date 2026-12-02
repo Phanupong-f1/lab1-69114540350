@@ -1,4 +1,4 @@
-
+# Convert a numeric score into a letter grade.
 def to_grade(score):
     if score < 0 or score > 100:
         raise ValueError("score must be between 0 and 100")
