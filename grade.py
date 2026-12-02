@@ -14,6 +14,7 @@ def to_grade(score):
         return "F"
 
 
+# Check whether a score is passing.
 def is_pass(score):
     return score >= 50
 
